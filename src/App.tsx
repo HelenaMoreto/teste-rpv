@@ -71,7 +71,6 @@ export function App() {
         </div>
 
         <div className="flex max-w-[400px] gap-4 justify-end mt-4">
-          <button type="reset" className="p-2 border border-zinc-600 rounded-sm">Reset</button>
           <button className="p-2 border border-zinc-600 rounded-sm bg-zinc-900 text-zinc-50">Enviar</button>
         </div>
       </form>
